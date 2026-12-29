@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Beyza Keskin — MSc Computer Science student at KIT and research assistant at FZI. Research in efficient and reliable machine learning, computer vision, and robot learning.">
-  <meta name="theme-color" content="#f7f8fa">
+  <meta name="theme-color" content="#fbfaf7">
   <title>Beyza Keskin · Machine Learning Research</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +19,7 @@
         <a href="#publications">Publications</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
-        <a class="nav-cv" href="Beyza_Keskin_CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">PDF</span></a>
+        <a class="nav-cv" href="Beyza_Keskin_CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </header>
@@ -27,81 +27,78 @@
   <main class="shell" id="main">
     <section class="intro" id="about" aria-labelledby="name">
       <div class="intro-main">
-        <p class="affiliation">Karlsruhe, Germany</p>
         <h1 id="name">Beyza Keskin</h1>
-        <p class="subtitle">Machine learning research &amp; engineering</p>
-        <p>I am a Master's student in Computer Science at the <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a> and a research assistant at the <a href="https://www.fzi.de/en/">FZI Research Center for Information Technology</a>.</p>
-        <p>My research so far has been mainly in computer vision and robot learning. I am interested in how neural architectures can make better use of computation, how models behave under distribution shift, and how multimodal representations can be refined and used for decision-making.</p>
+        <p class="subtitle">Machine learning research</p>
+        <p>I'm a master's student at the <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a> and a research assistant at the <a href="https://www.fzi.de/en/">FZI Research Center for Information Technology</a>.</p>
+        <p>I'm interested in understanding how neural networks use computation and what makes their predictions reliable. At FZI, I've been exploring these questions through mixtures of experts, studying how experts specialize, how routing decisions affect predictions, and how uncertainty can be estimated from expert outputs.</p>
+        <p>In my master's thesis, I'm investigating recursive computation in vision-language models for robot learning, with a particular interest in what individual refinement steps contribute and how additional computation affects model behavior.</p>
         <div class="social-links">
-          <a href="https://scholar.google.com/citations?user=C28PYQQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://www.linkedin.com/in/beyza-keskin-625314211/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="mailto:beyzakeskin2020@gmail.com">Email</a>
+          <a href="Beyza_Keskin_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="https://scholar.google.com/citations?user=C28PYQQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/Beyza1734" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/beyza-keskin-625314211/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+        <p class="availability">I expect to graduate in March 2027 and am open to research and ML engineering opportunities from April.</p>
       </div>
-      <aside class="intro-aside" aria-label="Current work and interests">
-        <h2>Currently</h2>
-        <div class="current">
-          <span class="current-role">M.Sc. Computer Science</span>
-          <span>KIT · Robotics &amp; AI</span>
-        </div>
-        <div class="current">
-          <span class="current-role">Research Assistant</span>
-          <span>FZI · Machine learning</span>
-        </div>
-        <div class="current">
-          <span class="current-role">Available from April 2027</span>
-          <span>Research and ML engineering opportunities</span>
-        </div>
-        <h2 class="interest-heading">Research interests</h2>
-        <ul class="interests">
-          <li>Efficient neural architectures</li>
-          <li>Mixture-of-Experts</li>
-          <li>Recursive computation</li>
-          <li>Reliable &amp; trustworthy ML</li>
-          <li>Multimodal learning</li>
-        </ul>
-      </aside>
+      <figure class="portrait">
+        <img src="assets/beyza-keskin.webp" width="1122" height="1402" alt="Beyza Keskin" fetchpriority="high">
+      </figure>
     </section>
 
     <section id="publications" class="section" aria-labelledby="pub-heading">
-      <div class="section-header">
-        <h2 id="pub-heading">Publications</h2>
-        <a class="subtle-link" href="https://scholar.google.com/citations?user=C28PYQQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-      </div>
+      <div class="section-header"><h2 id="pub-heading">Publications</h2></div>
       <article class="publication">
-        <div class="pub-index">
-          <span class="year">2026</span>
-          <span class="venue">ECCV Workshops</span>
-          <span class="pub-status">Forthcoming in Springer proceedings</span>
-        </div>
+        <figure class="pub-figure">
+          <div class="compatibility">
+            <table aria-label="Deployment compatibility for selected MoE formulations">
+              <thead><tr><th scope="col">MoE</th><th scope="col">FP32</th><th scope="col">TRT</th><th scope="col">FPGA</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Dynamic</th><td class="yes" aria-label="Supported">✓</td><td class="no" aria-label="Not supported">–</td><td class="no" aria-label="Not supported">–</td></tr>
+                <tr><th scope="row">Static</th><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td></tr>
+                <tr><th scope="row">Low-rank</th><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>Selected deployment compatibility · <a href="https://github.com/KASTEL-MobilityLab/sparse-moes-compile" target="_blank" rel="noopener">code repository</a></figcaption>
+        </figure>
         <div>
           <h3><a href="https://openreview.net/forum?id=2pdu7TcWzy" target="_blank" rel="noopener">Adapting Sparse Mixture-of-Experts Layers in CNNs for Compiler-Based Edge Deployment</a></h3>
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Federico Nicolás Peccia, J. Marius Zöllner</p>
-          <p>Adapting sparse expert architectures for compiler-compatible deployment on embedded devices, with evaluation of accuracy, latency and energy consumption.</p>
+          <p class="pub-venue">ECCV Workshops 2026 · Forthcoming in Springer proceedings</p>
+          <p>Adapting sparse expert layers for compiler-compatible edge deployment, with evaluation of accuracy, latency and energy consumption.</p>
           <div class="paper-links"><a href="https://openreview.net/forum?id=2pdu7TcWzy" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/sparse-moes-compile" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
       <article class="publication">
-        <div class="pub-index">
-          <span class="year">2026</span>
-          <span class="venue">IJCNN</span>
-        </div>
+        <figure class="pub-figure">
+          <div class="figure-pair detection">
+            <a href="https://arxiv.org/html/2604.18256v1" target="_blank" rel="noopener"><img src="assets/detection-day.jpg" width="958" height="540" alt="Daytime expert predictions of a nighttime street scene" loading="lazy"><span>Daytime expert</span></a>
+            <a href="https://arxiv.org/html/2604.18256v1" target="_blank" rel="noopener"><img src="assets/detection-moe.jpg" width="958" height="540" alt="Mixture-of-experts predictions on the same scene" loading="lazy"><span>MoE prediction</span></a>
+          </div>
+          <figcaption>Object detection examples · <a href="https://arxiv.org/html/2604.18256v1" target="_blank" rel="noopener">Fig. 1</a></figcaption>
+        </figure>
         <div>
           <h3><a href="https://arxiv.org/abs/2604.18256" target="_blank" rel="noopener">Domain-Specialized Object Detection via Model-Level Mixtures of Experts</a></h3>
           <p class="authors">Svetlana Pavlitska, Malte Stüven, <strong>Beyza Keskin</strong>, J. Marius Zöllner</p>
-          <p>Investigating domain specialization in mixtures of object detectors and its effect on detection performance and interpretability.</p>
+          <p class="pub-venue">IJCNN 2026</p>
+          <p>Combining domain-specialized YOLO detectors with learned gating to improve detection performance and understand expert contributions.</p>
           <div class="paper-links"><a href="https://arxiv.org/abs/2604.18256" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
       <article class="publication">
-        <div class="pub-index">
-          <span class="year">2025</span>
-          <span class="venue">STREAM Workshop @ ICCV</span>
-        </div>
+        <figure class="pub-figure">
+          <div class="figure-pair segmentation">
+            <a href="https://arxiv.org/html/2509.04816v1" target="_blank" rel="noopener"><img src="assets/segmentation-prediction.png" width="912" height="912" alt="Semantic segmentation prediction from the MoE" loading="lazy"><span>MoE prediction</span></a>
+            <a href="https://arxiv.org/html/2509.04816v1" target="_blank" rel="noopener"><img src="assets/segmentation-uncertainty.jpg" width="912" height="912" alt="Predictive uncertainty map for the same scene" loading="lazy"><span>MoE uncertainty</span></a>
+          </div>
+          <figcaption>Segmentation and uncertainty · <a href="https://arxiv.org/html/2509.04816v1" target="_blank" rel="noopener">Fig. 1</a></figcaption>
+        </figure>
         <div>
           <h3><a href="https://openaccess.thecvf.com/content/ICCV2025W/STREAM/html/Pavlitska_Extracting_Uncertainty_Estimates_from_Mixtures_of_Experts_for_Semantic_Segmentation_ICCVW_2025_paper.html" target="_blank" rel="noopener">Extracting Uncertainty Estimates from Mixtures of Experts for Semantic Segmentation</a></h3>
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Alwin Faßbender, Christian Hubschneider, J. Marius Zöllner</p>
-          <p>Exploring predictive uncertainty from expert predictions in semantic segmentation, including calibration and evaluation under distribution shift.</p>
+          <p class="pub-venue">STREAM Workshop @ ICCV 2025</p>
+          <p>Extracting predictive and routing uncertainty from mixtures of experts without architectural changes, including evaluation under distribution shift.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/ICCV2025W/STREAM/html/Pavlitska_Extracting_Uncertainty_Estimates_from_Mixtures_of_Experts_for_Semantic_Segmentation_ICCVW_2025_paper.html" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts/tree/main/uncertainty_deeplab" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -114,7 +111,6 @@
         <div>
           <h3>Recursive Vision-Language-Conditioned Policies for Robotic Imitation Learning</h3>
           <p>My thesis investigates recursive latent refinement in vision-language-conditioned policies for robotic manipulation. I am exploring the role of computational depth and intermediate supervision in policy learning, using controlled architectural ablations and simulation-based evaluation.</p>
-          <p class="methods">Vision-language models · Recursive computation · Imitation learning · PyTorch</p>
         </div>
       </article>
       <article class="research-project">
@@ -122,7 +118,6 @@
         <div>
           <h3>Inference-Time Expert Routing and Model Reliability</h3>
           <p>At FZI, I work on Mixture-of-Experts models for visual perception. My current work examines how interventions in expert routing affect model behavior under distribution shift, building on earlier work on uncertainty estimation, domain specialization and efficient sparse architectures.</p>
-          <p class="methods">Mixture-of-Experts · Computer vision · Uncertainty estimation · Robustness</p>
         </div>
       </article>
     </section>
@@ -161,7 +156,7 @@
   </main>
 
   <footer class="shell footer">
-    <span>Beyza Keskin · Karlsruhe, Germany</span>
+    <span>Beyza Keskin · Karlsruhe, Germany · Updated December 2026</span>
     <a href="mailto:beyzakeskin2020@gmail.com">Contact</a>
   </footer>
 </body>
