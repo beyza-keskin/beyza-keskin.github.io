@@ -26,11 +26,13 @@ nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
 nav a { font-size: .88rem; color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--accent); text-decoration: underline; }
 .nav-cv { color: var(--accent); }
-.intro { padding: 3.6rem 0 3rem; display: grid; grid-template-columns: minmax(0, 1fr) 225px; gap: 3.6rem; align-items: start; }
+.intro { padding: 3.6rem 0 3rem; display: grid; grid-template-columns: minmax(0, 1fr) 225px; grid-template-areas: "heading ." "bio portrait"; column-gap: 3.6rem; align-items: start; }
+.intro-heading { grid-area: heading; }
+.intro-main { grid-area: bio; }
 h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(2.5rem, 5vw, 3.65rem); line-height: 1.1; letter-spacing: -.035em; color: #203839; }
 .subtitle { color: var(--accent); font-size: 1.02rem; margin: .55rem 0 1.5rem; }
 .intro-main > p:not(.subtitle):not(.availability) { margin: 0 0 .85rem; font-size: .98rem; }
-.portrait { margin: .2rem 0 0; }
+.portrait { grid-area: portrait; margin: .2rem 0 0; }
 .portrait img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .social-links { display: flex; flex-wrap: wrap; gap: .55rem 1rem; margin-top: 1.3rem; font-size: .93rem; }
 .social-links a { text-decoration: underline; font-weight: 540; }
@@ -44,7 +46,8 @@ h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 500
 .pub-figure figcaption { margin-top: .5rem; color: var(--quiet); font-size: .72rem; line-height: 1.5; }
 .figure-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .4rem; }
 .figure-pair a { display: block; text-decoration: none; color: var(--muted); min-width: 0; }
-.figure-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 2px; }
+.figure-single { display: block; }
+.figure-pair img, .figure-single img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 2px; }
 .figure-pair span { display: block; margin-top: .28rem; font-size: .68rem; line-height: 1.2; text-align: center; }
 .figure-pair a:hover span { color: var(--accent); text-decoration: underline; }
 .compatibility { padding: .4rem .3rem; background: #f0f3ed; border: 1px solid #d5ded6; border-radius: 3px; }
@@ -77,7 +80,7 @@ h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 500
 .footer { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-top: 1px solid var(--line); padding-block: 1.3rem 2rem; color: var(--quiet); font-size: .8rem; }
 @media (max-width: 800px) {
   .shell { width: calc(100% - 2.5rem); }
-  .intro { grid-template-columns: minmax(0,1fr) 185px; gap: 2rem; padding-top: 2.7rem; }
+  .intro { grid-template-columns: minmax(0,1fr) 185px; column-gap: 2rem; padding-top: 2.7rem; }
   .publication { grid-template-columns: 185px minmax(0,1fr); gap: 1.3rem; }
   nav { gap: .85rem; }
 }
@@ -86,8 +89,8 @@ h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-weight: 500
   .nav-inner { flex-wrap: wrap; justify-content: flex-start; gap: .4rem; padding-block: .8rem; }
   nav { width: 100%; gap: .5rem 1rem; }
   nav a { font-size: .84rem; }
-  .intro { grid-template-columns: 1fr; gap: 1.45rem; padding: 1.8rem 0 2.15rem; }
-  .portrait { grid-row: 1; width: min(43%, 170px); margin: 0; }
+  .intro { grid-template-columns: 1fr; grid-template-areas: "portrait" "heading" "bio"; column-gap: 0; padding: 1.8rem 0 2.15rem; }
+  .portrait { width: min(43%, 170px); margin: 0 0 1.45rem; }
   .subtitle { margin-bottom: .95rem; }
   .section { padding: 1.85rem 0 2rem; }
   .section-header { margin-bottom: .6rem; }
