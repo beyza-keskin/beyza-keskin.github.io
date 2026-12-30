@@ -9,7 +9,7 @@
   <!-- Favicon adapted from supplied Unsplash image: mavis-hopper-_v9s-JpUpNk. -->
   <link rel="icon" href="favicon.ico?v=3" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" href="favicon.png?v=3" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,7 @@
         <a href="#publications">Publications</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
-        <a class="nav-cv" href="Beyza_Keskin_CV.pdf?v=20261230" target="_blank" rel="noopener">CV</a>
+        <a class="nav-cv" href="Beyza_Keskin_CV.pdf?v=20261230-web" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </header>
@@ -30,19 +30,19 @@
     <section class="intro" id="about" aria-labelledby="name">
       <div class="intro-heading">
         <h1 id="name">Beyza Keskin</h1>
-        <p class="subtitle">Machine learning research</p>
+        <p class="subtitle">Efficient and reliable machine learning</p>
       </div>
       <div class="intro-main">
-        <p>I'm a master's student at the <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a> and a research assistant at the <a href="https://www.fzi.de/en/">FZI Research Center for Information Technology</a>.</p>
-        <p>I'm interested in understanding how neural networks use computation and what makes their predictions reliable. At FZI, I've been exploring these questions through mixtures of experts, studying how experts specialize, how routing decisions affect predictions, and how uncertainty can be estimated from expert outputs.</p>
-        <p>In my master's thesis, I'm investigating recursive computation in vision-language models for robot learning, with a particular interest in what individual refinement steps contribute and how additional computation affects model behavior.</p>
+        <p>I'm a master's student in computer science at the <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a> and a research assistant at the <a href="https://www.fzi.de/en/">FZI Research Center for Information Technology</a>. I'm interested in how neural networks use computation, how their architectures influence model behavior, and when their predictions can be trusted.</p>
+        <p>At FZI, I develop and evaluate Mixture-of-Experts models for computer vision, with a focus on expert specialization, uncertainty estimation and efficient deployment.</p>
+        <p>In my master's thesis, I'm investigating recursive computation in vision-language models, particularly how additional refinement steps affect learned representations and predictions.</p>
+        <p class="availability">I expect to graduate in March 2027 and am open to research and ML engineering opportunities from April.</p>
         <div class="social-links">
           <a href="mailto:beyzakeskin2020@gmail.com">Email</a>
-          <a href="Beyza_Keskin_CV.pdf?v=20261230" target="_blank" rel="noopener">CV</a>
+          <a href="Beyza_Keskin_CV.pdf?v=20261230-web" target="_blank" rel="noopener">CV</a>
           <a href="https://scholar.google.com/citations?user=C28PYQQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
           <a href="https://www.linkedin.com/in/beyza-keskin-625314211/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-        <p class="availability">I expect to graduate in March 2027 and am open to research and ML engineering opportunities from April.</p>
       </div>
       <figure class="portrait">
         <img src="assets/beyza-keskin.webp?v=3" width="1122" height="1402" alt="Beyza Keskin" fetchpriority="high">
@@ -53,23 +53,21 @@
       <div class="section-header"><h2 id="pub-heading">Publications</h2></div>
       <article class="publication">
         <figure class="pub-figure">
-          <div class="compatibility">
-            <table aria-label="Deployment compatibility for selected MoE formulations">
-              <thead><tr><th scope="col">MoE</th><th scope="col">FP32</th><th scope="col">TRT</th><th scope="col">FPGA</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Dynamic</th><td class="yes" aria-label="Supported">✓</td><td class="no" aria-label="Not supported">–</td><td class="no" aria-label="Not supported">–</td></tr>
-                <tr><th scope="row">Static</th><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td></tr>
-                <tr><th scope="row">Low-rank</th><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td><td class="yes" aria-label="Supported">✓</td></tr>
-              </tbody>
-            </table>
+          <div class="latency-chart" role="img" aria-label="VGG-11 inference latency: full expert-weight merging, 1.44 milliseconds; low-rank merging, 0.34 milliseconds.">
+            <div class="latency-heading">Inference latency (ms)</div>
+            <div class="latency-label"><span>Full weight merging</span><strong>1.44</strong></div>
+            <div class="latency-track"><div class="latency-bar full"></div></div>
+            <div class="latency-label"><span>Low-rank MoE</span><strong>0.34</strong></div>
+            <div class="latency-track"><div class="latency-bar low-rank"></div></div>
           </div>
-          <figcaption>Selected deployment compatibility · <a href="https://github.com/KASTEL-MobilityLab/sparse-moes-compile" target="_blank" rel="noopener">code repository</a></figcaption>
+          <figcaption>VGG-11 · 8 experts · Top-1 · TensorRT INT8 on NVIDIA Jetson</figcaption>
         </figure>
         <div>
           <h3><a href="https://openreview.net/forum?id=2pdu7TcWzy" target="_blank" rel="noopener">Adapting Sparse Mixture-of-Experts Layers in CNNs for Compiler-Based Edge Deployment</a></h3>
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Federico Nicolás Peccia, J. Marius Zöllner</p>
           <p class="pub-venue">ECCV Workshops 2026 · Forthcoming in Springer proceedings</p>
-          <p>Adapting sparse expert layers for compiler-compatible edge deployment, with evaluation of accuracy, latency and energy consumption.</p>
+          <p>Adapting sparse MoE layers for compiler-based deployment on edge devices. On NVIDIA Jetson, our low-rank formulation reduces VGG-11 inference latency from 1.44 to 0.34 ms using TensorRT INT8, at comparable accuracy to full expert-weight merging.</p>
+          <p class="contribution"><strong>My contribution:</strong> Designed and implemented the low-rank MoE layer and benchmarked accuracy, latency and energy on Jetson.</p>
           <div class="paper-links"><a href="https://openreview.net/forum?id=2pdu7TcWzy" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/sparse-moes-compile" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -82,7 +80,8 @@
           <h3><a href="https://arxiv.org/abs/2604.18256" target="_blank" rel="noopener">Domain-Specialized Object Detection via Model-Level Mixtures of Experts</a></h3>
           <p class="authors">Svetlana Pavlitska, Malte Stüven, <strong>Beyza Keskin</strong>, J. Marius Zöllner</p>
           <p class="pub-venue">IJCNN 2026</p>
-          <p>Combining domain-specialized YOLO detectors with learned gating to improve detection performance and understand expert contributions.</p>
+          <p>Combining domain-specialized YOLO detectors through learned routing, outperforming conventional ensembles on BDD100K while enabling analysis of individual expert contributions. The jointly trained baseline generally remains stronger in detection accuracy.</p>
+          <p class="contribution"><strong>My contribution:</strong> Developed and evaluated YOLO-based domain-specialized object detectors on BDD100K.</p>
           <div class="paper-links"><a href="https://arxiv.org/abs/2604.18256" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -98,7 +97,8 @@
           <h3><a href="https://openaccess.thecvf.com/content/ICCV2025W/STREAM/html/Pavlitska_Extracting_Uncertainty_Estimates_from_Mixtures_of_Experts_for_Semantic_Segmentation_ICCVW_2025_paper.html" target="_blank" rel="noopener">Extracting Uncertainty Estimates from Mixtures of Experts for Semantic Segmentation</a></h3>
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Alwin Faßbender, Christian Hubschneider, J. Marius Zöllner</p>
           <p class="pub-venue">STREAM Workshop @ ICCV 2025</p>
-          <p>Extracting predictive and routing uncertainty from mixtures of experts without architectural changes, including evaluation under distribution shift.</p>
+          <p>Extracting uncertainty estimates from existing MoE architectures without architectural modifications, with improved alignment between uncertainty and prediction errors in several evaluated settings under distribution shift.</p>
+          <p class="contribution"><strong>My contribution:</strong> Developed and evaluated uncertainty estimation methods on A2D2 and Cityscapes, including calibration and out-of-distribution analysis.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/ICCV2025W/STREAM/html/Pavlitska_Extracting_Uncertainty_Estimates_from_Mixtures_of_Experts_for_Semantic_Segmentation_ICCVW_2025_paper.html" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts/tree/main/uncertainty_deeplab" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -107,10 +107,23 @@
     <section id="research" class="section" aria-labelledby="research-heading">
       <div class="section-header"><h2 id="research-heading">Current research</h2></div>
       <article class="research-project">
-        <div class="project-meta"><span>Master's thesis</span><span>KIT · Oct 2025 – present</span></div>
+        <div class="project-meta">
+          <span>Research project &amp; master's thesis</span><span>KIT · Oct 2025 – present</span>
+          <figure class="thesis-figure">
+            <div class="policy-diagram" role="img" aria-label="Images and instruction are encoded by a vision-language model. A shared recursive head performs two H-cycles, each with two L-updates. The action head predicts seven B-spline control points, decoded into sixteen future actions by BEAST.">
+              <div class="policy-node"><strong>Vision-language model</strong><small>Images + instruction</small></div>
+              <div class="policy-arrow" aria-hidden="true">↓</div>
+              <div class="policy-node recurrent"><strong>Recursive head</strong><small>H1 → H2<br>2 L-updates per cycle</small></div>
+              <div class="policy-arrow" aria-hidden="true">↓</div>
+              <div class="policy-node"><strong>BEAST action decoder</strong><small>7 control points → 16 actions</small></div>
+            </div>
+            <figcaption>Simplified H2L2 policy</figcaption>
+          </figure>
+        </div>
         <div>
           <h3>Recursive Vision-Language-Conditioned Policies for Robotic Imitation Learning</h3>
-          <p>My thesis investigates recursive latent refinement in vision-language-conditioned policies for robotic manipulation. I am exploring the role of computational depth and intermediate supervision in policy learning, using controlled architectural ablations and simulation-based evaluation.</p>
+          <p>I develop and evaluate recursive vision-language-conditioned policies in PyTorch, studying computational depth and intermediate supervision on the LIBERO and LIBERO-Plus robotic manipulation benchmarks.</p>
+          <p><strong>Current finding:</strong> On 1,024 held-out LIBERO observations, the second H-cycle reduced mean action prediction error across all three tested recurrence depths, but increased error on 14.8–19.3% of individual observations, depending on the model. This offline analysis examines when additional computation helps or hurts predictions.</p>
         </div>
       </article>
       <article class="research-project">
@@ -143,7 +156,7 @@
           <div class="experience-item">
             <h4>Student Intern, Mobile Robotics</h4>
             <p>FZI · Nov 2024 – Mar 2025</p>
-            <p>Autonomous exploration, mapping and navigation with ROS2.</p>
+            <p>Developed and tested autonomous exploration algorithms for the Boston Dynamics Spot robot using ROS2, Python and C++.</p>
           </div>
           <div class="experience-item">
             <h4>Student Intern, Trustworthy ML</h4>
@@ -151,6 +164,10 @@
             <p>Contributed to <a href="https://www.validaitor.com" target="_blank" rel="noopener">VALIDAITOR</a>, implementing explainability tools for ML model testing.</p>
           </div>
         </div>
+      </div>
+      <div class="technical-skills">
+        <h3 class="category">Technical skills</h3>
+        <p>Python, C++, PyTorch · ONNX, TensorRT, IREE, NVIDIA Jetson · Linux, HPC/SLURM, ROS2</p>
       </div>
     </section>
   </main>
