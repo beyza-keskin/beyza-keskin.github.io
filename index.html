@@ -21,7 +21,7 @@
         <a href="#publications">Publications</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
-        <a class="nav-cv" href="Beyza_Keskin_CV.pdf?v=20261230-web" target="_blank" rel="noopener">CV</a>
+        <a class="nav-cv" href="Beyza_Keskin_CV.pdf?v=20270101-web" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </header>
@@ -35,11 +35,11 @@
       <div class="intro-main">
         <p>I'm a master's student in computer science at the <a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a> and a research assistant at the <a href="https://www.fzi.de/en/">FZI Research Center for Information Technology</a>. I'm interested in how neural networks use computation, how their architectures influence model behavior, and when their predictions can be trusted.</p>
         <p>At FZI, I develop and evaluate Mixture-of-Experts models for computer vision, with a focus on expert specialization, uncertainty estimation and efficient deployment.</p>
-        <p>In my master's thesis, I'm investigating recursive computation in vision-language models, particularly how additional refinement steps affect learned representations and predictions.</p>
+        <p>In my master's thesis, I'm investigating recursive computation in vision-language-conditioned policies, particularly how additional refinement steps affect learned representations and predictions.</p>
         <p class="availability">I expect to graduate in March 2027 and am open to research and ML engineering opportunities from April.</p>
         <div class="social-links">
           <a href="mailto:beyzakeskin2020@gmail.com">Email</a>
-          <a href="Beyza_Keskin_CV.pdf?v=20261230-web" target="_blank" rel="noopener">CV</a>
+          <a href="Beyza_Keskin_CV.pdf?v=20270101-web" target="_blank" rel="noopener">CV</a>
           <a href="https://scholar.google.com/citations?user=C28PYQQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
           <a href="https://www.linkedin.com/in/beyza-keskin-625314211/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
@@ -67,7 +67,7 @@
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Federico Nicolás Peccia, J. Marius Zöllner</p>
           <p class="pub-venue">ECCV Workshops 2026 · Forthcoming in Springer proceedings</p>
           <p>Adapting sparse MoE layers for compiler-based deployment on edge devices. On NVIDIA Jetson, our low-rank formulation reduces VGG-11 inference latency from 1.44 to 0.34 ms using TensorRT INT8, at comparable accuracy to full expert-weight merging.</p>
-          <p class="contribution"><strong>My contribution:</strong> Designed and implemented the low-rank MoE layer and benchmarked accuracy, latency and energy on Jetson.</p>
+          <p class="contribution"><strong>My contribution:</strong> Designed and implemented compiler-compatible sparse and low-rank MoE layers, evaluated architectural variants across CNN backbones, and benchmarked accuracy, latency and energy consumption on NVIDIA Jetson Orin Nano.</p>
           <div class="paper-links"><a href="https://openreview.net/forum?id=2pdu7TcWzy" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/sparse-moes-compile" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -81,7 +81,7 @@
           <p class="authors">Svetlana Pavlitska, Malte Stüven, <strong>Beyza Keskin</strong>, J. Marius Zöllner</p>
           <p class="pub-venue">IJCNN 2026</p>
           <p>Combining domain-specialized YOLO detectors through learned routing, outperforming conventional ensembles on BDD100K while enabling analysis of individual expert contributions. The jointly trained baseline generally remains stronger in detection accuracy.</p>
-          <p class="contribution"><strong>My contribution:</strong> Developed and evaluated YOLO-based domain-specialized object detectors on BDD100K.</p>
+          <p class="contribution"><strong>My contribution:</strong> Developed and evaluated YOLO-based domain-specialized object detectors on BDD100K and contributed experimental results and methodological analysis to the publication.</p>
           <div class="paper-links"><a href="https://arxiv.org/abs/2604.18256" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -98,7 +98,7 @@
           <p class="authors">Svetlana Pavlitska, <strong>Beyza Keskin</strong>, Alwin Faßbender, Christian Hubschneider, J. Marius Zöllner</p>
           <p class="pub-venue">STREAM Workshop @ ICCV 2025</p>
           <p>Extracting uncertainty estimates from existing MoE architectures without architectural modifications, with improved alignment between uncertainty and prediction errors in several evaluated settings under distribution shift.</p>
-          <p class="contribution"><strong>My contribution:</strong> Developed and evaluated uncertainty estimation methods on A2D2 and Cityscapes, including calibration and out-of-distribution analysis.</p>
+          <p class="contribution"><strong>My contribution:</strong> Designed and implemented the uncertainty evaluation pipeline, developed additional expert-based uncertainty estimation methods, and conducted comparative experiments under distribution shift on A2D2 and Cityscapes, including calibration and out-of-distribution analysis.</p>
           <div class="paper-links"><a href="https://openaccess.thecvf.com/content/ICCV2025W/STREAM/html/Pavlitska_Extracting_Uncertainty_Estimates_from_Mixtures_of_Experts_for_Semantic_Segmentation_ICCVW_2025_paper.html" target="_blank" rel="noopener">Paper</a><a href="https://github.com/KASTEL-MobilityLab/mixtures-of-experts/tree/main/uncertainty_deeplab" target="_blank" rel="noopener">Code</a></div>
         </div>
       </article>
@@ -122,7 +122,7 @@
         </div>
         <div>
           <h3>Recursive Vision-Language-Conditioned Policies for Robotic Imitation Learning</h3>
-          <p>I develop and evaluate vision-language-conditioned policies in PyTorch, using a shared Transformer module for recursive latent refinement. My research examines computational depth and intermediate supervision on the LIBERO and LIBERO-Plus robotic manipulation benchmarks.</p>
+          <p>I develop vision-language-conditioned policies using a weight-shared Transformer head for recursive latent refinement. I designed and implemented the policy architecture, training and evaluation pipelines in PyTorch, and investigate computational depth, intermediate supervision and representation refinement through controlled experiments on LIBERO, LIBERO-Plus and RoboCasa.</p>
         </div>
       </article>
       <article class="research-project">
@@ -166,7 +166,7 @@
       </div>
       <div class="technical-skills">
         <h3 class="category">Technical skills</h3>
-        <p>Python, C++, PyTorch · Transformers, Mixture-of-Experts · Inference optimization, ONNX, TensorRT, IREE, NVIDIA Jetson · Linux, HPC/SLURM, ROS2</p>
+        <p>Python, C++, PyTorch · Transformers, Mixture-of-Experts, multimodal learning · Model and inference optimization, INT8 quantization, ONNX, TensorRT, IREE, NVIDIA Jetson · Git, Linux, HPC/SLURM, ROS2</p>
       </div>
     </section>
   </main>
