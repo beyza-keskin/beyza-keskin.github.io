@@ -110,10 +110,10 @@
         <div class="project-meta">
           <span>Research project &amp; master's thesis</span><span>KIT · Oct 2025 – present</span>
           <figure class="thesis-figure">
-            <div class="policy-diagram" role="img" aria-label="Images and instruction are encoded by a vision-language model. A shared recursive head performs two H-cycles, each with two L-updates. The action head predicts seven B-spline control points, decoded into sixteen future actions by BEAST.">
+            <div class="policy-diagram" role="img" aria-label="Images and instruction are encoded by a vision-language model. A shared Transformer-based recursive head performs two H-cycles, each with two L-updates. The action head predicts seven B-spline control points, decoded into sixteen future actions by BEAST.">
               <div class="policy-node"><strong>Vision-language model</strong><small>Images + instruction</small></div>
               <div class="policy-arrow" aria-hidden="true">↓</div>
-              <div class="policy-node recurrent"><strong>Recursive head</strong><small>H1 → H2<br>2 L-updates per cycle</small></div>
+              <div class="policy-node recurrent"><strong>Recursive Transformer head</strong><small>H1 → H2<br>2 L-updates per cycle</small></div>
               <div class="policy-arrow" aria-hidden="true">↓</div>
               <div class="policy-node"><strong>BEAST action decoder</strong><small>7 control points → 16 actions</small></div>
             </div>
@@ -122,7 +122,7 @@
         </div>
         <div>
           <h3>Recursive Vision-Language-Conditioned Policies for Robotic Imitation Learning</h3>
-          <p>I develop and evaluate recursive vision-language-conditioned policies in PyTorch, studying computational depth and intermediate supervision on the LIBERO and LIBERO-Plus robotic manipulation benchmarks.</p>
+          <p>I develop and evaluate vision-language-conditioned policies in PyTorch, using a shared Transformer module for recursive latent refinement. My research examines computational depth and intermediate supervision on the LIBERO and LIBERO-Plus robotic manipulation benchmarks.</p>
           <p><strong>Current finding:</strong> On 1,024 held-out LIBERO observations, the second H-cycle reduced mean action prediction error across all three tested recurrence depths, but increased error on 14.8–19.3% of individual observations, depending on the model. This offline analysis examines when additional computation helps or hurts predictions.</p>
         </div>
       </article>
@@ -167,13 +167,13 @@
       </div>
       <div class="technical-skills">
         <h3 class="category">Technical skills</h3>
-        <p>Python, C++, PyTorch · ONNX, TensorRT, IREE, NVIDIA Jetson · Linux, HPC/SLURM, ROS2</p>
+        <p>Python, C++, PyTorch · Transformers, Mixture-of-Experts · Inference optimization, ONNX, TensorRT, IREE, NVIDIA Jetson · Linux, HPC/SLURM, ROS2</p>
       </div>
     </section>
   </main>
 
   <footer class="shell footer">
-    <span>Beyza Keskin · KIT · Karlsruhe, Germany · Last updated Dec 2026</span>
+    <span>Beyza Keskin · KIT · Karlsruhe, Germany · Last updated Jan 2027</span>
     <a href="mailto:beyzakeskin2020@gmail.com">Email</a>
   </footer>
 </body>
